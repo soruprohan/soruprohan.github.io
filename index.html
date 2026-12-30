@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md. Sorup Rohan | CSE Undergraduate, KUET</title>
+    <meta name="description"
+        content="Md. Sorup Rohan, a Computer Science & Engineering undergraduate at KUET interested in research on machine learning, deep learning, natural language processing and computer vision.">
+    <meta name="author" content="Md. Sorup Rohan">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Md. Sorup Rohan | CSE Undergraduate, KUET">
+    <meta property="og:description"
+        content="Computer Science undergraduate interested in research on machine learning, deep learning, natural language processing and computer vision.">
+    <meta property="og:image" content="assets/img/profile.png">
+
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237cc6f7'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%2306263d'%3ESR%3C/text%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Apply saved theme before paint to avoid a flash -->
+    <script>
+        document.documentElement.classList.add('js');
+        try {
+            const t = localStorage.getItem('theme');
+            if (t) document.documentElement.setAttribute('data-theme', t);
+        } catch (e) { }
+    </script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ============ Header ============ -->
+    <header class="site-header" id="top">
+        <nav class="nav container" aria-label="Primary">
+            <a href="#home" class="brand" aria-label="Md. Sorup Rohan, home">
+                <span class="brand-mark">SR</span>
+                <span class="brand-name">Sorup Rohan</span>
+            </a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#journey">Journey</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode">
+                    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4" />
+                        <path
+                            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+                <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Open menu"
+                    aria-expanded="false" aria-controls="nav-links">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <!-- ============ Hero ============ -->
+        <section class="hero container" id="home">
+            <div class="hero-text">
+                <p class="eyebrow">Hello, I'm</p>
+                <h1 class="hero-name">Md. Sorup Rohan</h1>
+                <p class="hero-role">
+                    Computer Science &amp; Engineering undergraduate at
+                    <a href="https://www.kuet.ac.bd" target="_blank" rel="noopener">KUET</a>
+                </p>
+                <p class="hero-focus">Machine Learning, Deep Learning, Natural Language Processing and Computer Vision</p>
+                <p class="hero-summary">
+                    I am interested in how well learning systems hold up on languages, data and conditions they were
+                    not designed for. I am preparing for graduate study and a career in research.
+                </p>
+
+                <div class="hero-cta">
+                    <a href="assets/sorupCV.pdf" class="btn btn-primary" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14" />
+                        </svg>
+                        Download CV
+                    </a>
+                    <a href="#contact" class="btn btn-ghost">Get in touch</a>
+                </div>
+
+                <ul class="socials" aria-label="Social links">
+                    <li><a href="https://github.com/soruprohan" target="_blank" rel="noopener" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" class="fill">
+                                <path
+                                    d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z" />
+                            </svg>
+                        </a></li>
+                    <li><a href="https://www.linkedin.com/in/soruprohan" target="_blank" rel="noopener"
+                            aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" class="fill">
+                                <path
+                                    d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z" />
+                            </svg>
+                        </a></li>
+                    <li><a href="https://www.facebook.com/soruprohan" target="_blank" rel="noopener"
+                            aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" class="fill">
+                                <path
+                                    d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07z" />
+                            </svg>
+                        </a></li>
+                    <li><a href="https://www.instagram.com/sorup_rohan" target="_blank" rel="noopener"
+                            aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+                                <circle cx="12" cy="12" r="4.2" />
+                                <circle cx="17.4" cy="6.6" r="0.6" class="fill" />
+                            </svg>
+                        </a></li>
+                    <li><a href="mailto:sorupr5@gmail.com" aria-label="Email">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="2.5" y="4.5" width="19" height="15" rx="2" />
+                                <path d="M3 6l9 7 9-7" />
+                            </svg>
+                        </a></li>
+                </ul>
+            </div>
+
+            <div class="hero-visual">
+                <div class="portrait">
+                    <picture>
+                        <source srcset="assets/img/profile.webp" type="image/webp">
+                        <img src="assets/img/profile.png" alt="Portrait of Md. Sorup Rohan" width="576" height="720">
+                    </picture>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ About ============ -->
+        <section class="section container" id="about">
+            <header class="section-head reveal">
+                <span class="section-num">01</span>
+                <h2>About me</h2>
+            </header>
+
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>
+                        I am a Computer Science &amp; Engineering undergraduate at <strong>Khulna University of
+                            Engineering &amp; Technology (KUET)</strong>, Bangladesh. My research interests are
+                        <strong>machine learning</strong>, <strong>deep learning</strong>, <strong>natural language
+                            processing</strong>, <strong>computer vision</strong> and <strong>data science</strong>.
+                    </p>
+                    <p>
+                        My coursework has also taken me close to how computers work: I have written a compiler
+                        front-end and interpreter, designed an 18-bit CPU in Logisim, rendered a 3D scene in OpenGL and
+                        programmed an ESP32 robot. I have built web and mobile applications with Spring Boot, Laravel,
+                        Android and SwiftUI.
+                    </p>
+                    <p>
+                        I plan to continue into graduate study and research, and I welcome conversations with
+                        researchers working on related problems.
+                    </p>
+                </div>
+
+                <aside class="facts reveal" aria-label="Quick facts">
+                    <div class="fact">
+                        <span class="fact-value">3.92</span>
+                        <span class="fact-label">CGPA out of 4.00, as of 7th semester</span>
+                    </div>
+                    <div class="fact">
+                        <span class="fact-value">4<sup>th</sup><small>/121</small></span>
+                        <span class="fact-label">Class rank, CSE</span>
+                    </div>
+                    <div class="fact">
+                        <span class="fact-value">27</span>
+                        <span class="fact-label">Public repositories on GitHub</span>
+                    </div>
+                    <div class="fact">
+                        <span class="fact-value is-long">ML · NLP · CV</span>
+                        <span class="fact-label">Research interests</span>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- ============ Journey / Timeline ============ -->
+        <section class="section container" id="journey">
+            <header class="section-head reveal">
+                <span class="section-num">02</span>
+                <h2>Journey</h2>
+            </header>
+
+            <ol class="timeline">
+                <li class="tl-item reveal">
+                    <span class="tl-date">2023 to present</span>
+                    <div class="tl-body">
+                        <h3>Khulna University of Engineering &amp; Technology</h3>
+                        <p class="tl-where">B.Sc. in Computer Science &amp; Engineering, Khulna</p>
+                        <p>CGPA 3.92 / 4.00 as of the 7th semester, ranked 4th of 121.</p>
+                    </div>
+                </li>
+                <li class="tl-item reveal">
+                    <span class="tl-date">2019 to 2021</span>
+                    <div class="tl-body">
+                        <h3>Cantonment Public School &amp; College, Rangpur</h3>
+                        <p class="tl-where">Higher Secondary Certificate (HSC)</p>
+                        <p>GPA 5.00 / 5.00.</p>
+                    </div>
+                </li>
+                <li class="tl-item reveal">
+                    <span class="tl-date">2011 to 2019</span>
+                    <div class="tl-body">
+                        <h3>Rangpur Zilla School, Rangpur</h3>
+                        <p class="tl-where">Secondary School Certificate (SSC)</p>
+                        <p>GPA 5.00 / 5.00.</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <!-- ============ Research ============ -->
+        <section class="section container" id="research">
+            <header class="section-head reveal">
+                <span class="section-num">03</span>
+                <h2>Research</h2>
+            </header>
+
+            <div class="research-list">
+                <article class="research-item reveal">
+                    <div class="research-head">
+                        <h3>Open-vocabulary detection for South Asian road scenes</h3>
+                        <p class="research-status">Manuscript in preparation</p>
+                    </div>
+                    <div class="research-body">
+                        <p>Can detectors that take class names as text find rickshaws and other local vehicles with few or no new labels?</p>
+                        <ul class="tags">
+                            <li>Object detection</li>
+                            <li>Vision-language models</li>
+                            <li>Few-shot learning</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="research-item reveal">
+                    <div class="research-head">
+                        <h3>Forecasting electricity demand under load shedding</h3>
+                        <p class="research-status">Manuscript in preparation, joint work</p>
+                    </div>
+                    <div class="research-body">
+                        <p>Compares time-series foundation models with tuned baselines on Bangladesh's grid, and recovers the demand that load shedding hides.</p>
+                        <ul class="tags">
+                            <li>Time-series foundation models</li>
+                            <li>Censored data</li>
+                            <li>Probabilistic forecasting</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="research-item reveal">
+                    <div class="research-head">
+                        <h3>Bangla text in generated images</h3>
+                        <p class="research-status">Ongoing</p>
+                    </div>
+                    <div class="research-body">
+                        <p>A benchmark of how accurately text-to-image models write Bangla, and a synthetic-data method for improving them.</p>
+                        <ul class="tags">
+                            <li>Text-to-image models</li>
+                            <li>Benchmark design</li>
+                            <li>Bangla OCR</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============ Projects ============ -->
+        <section class="section container" id="projects">
+            <header class="section-head reveal">
+                <span class="section-num">04</span>
+                <h2>Selected projects</h2>
+            </header>
+
+            <div class="filters reveal" role="group" aria-label="Filter projects">
+                <button class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+                <button class="filter" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
+                <button class="filter" data-filter="web" aria-pressed="false">Web &amp; Backend</button>
+                <button class="filter" data-filter="mobile" aria-pressed="false">Mobile</button>
+                <button class="filter" data-filter="systems" aria-pressed="false">Systems &amp; Graphics</button>
+                <button class="filter" data-filter="hardware" aria-pressed="false">Hardware &amp; IoT</button>
+            </div>
+
+            <div class="projects-grid" id="projects-grid">
+
+                <article class="project featured" data-category="ai mobile">
+                    <div class="project-top">
+                        <span class="project-kind">Team hackathon win · 2026</span>
+                        <a class="project-link" href="https://github.com/soruprohan/UIU_Hacathon" target="_blank"
+                            rel="noopener" aria-label="Disha on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17L17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+                    </div>
+                    <h3>Disha</h3>
+                    <p class="project-sub">Offline AI disaster-response companion for Bangladesh</p>
+                    <p>Runs Gemma 4 fully on the phone to triage rescue messages, give cited first-aid answers and find the nearest shelter.</p>
+                    <ul class="tags">
+                        <li>Gemma 4</li>
+                        <li>On-device LLM</li>
+                        <li>RAG</li>
+                        <li>Kotlin</li>
+                        <li>Python</li>
+                    </ul>
+                </article>
+
+                <article class="project featured" data-category="ai">
+                    <div class="project-top">
+                        <span class="project-kind">Machine Learning · 2026</span>
+                        <a class="project-link" href="https://github.com/soruprohan/ml-project" target="_blank"
+                            rel="noopener" aria-label="Student Stress Profiles on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17L17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+                    </div>
+                    <h3>Student Stress Profiles</h3>
+                    <p class="project-sub">Unsupervised learning on a survey of 987 students</p>
+                    <p>Found three stress profiles with four clustering methods. In a team of five, I did the factor analysis and feature engineering.</p>
+                    <ul class="tags">
+                        <li>Python</li>
+                        <li>scikit-learn</li>
+                        <li>Factor analysis</li>
+                        <li>Clustering</li>
+                        <li>WEKA</li>
+                    </ul>
+                </article>
+
+                <article class="project featured" data-category="ai">
+                    <div class="project-top">
+                        <span class="project-kind">Team project · NLP · 2026</span>
+                        <a class="project-link" href="https://github.com/sifatul-islam-onik/ADE-Sentinel" target="_blank"
+                            rel="noopener" aria-label="ADE-Sentinel on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17L17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+                    </div>
+                    <h3>ADE-Sentinel</h3>
+                    <p class="project-sub">Finding adverse drug events in case reports</p>
+                    <p>Detects sentences that report an adverse drug event, then tags the drug and its effect. A research prototype, not a clinical tool.</p>
+                    <ul class="tags">
+                        <li>Python</li>
+                        <li>PyTorch</li>
+                        <li>BiLSTM-CRF</li>
+                        <li>BiomedBERT</li>
+                        <li>Streamlit</li>
+                    </ul>
+                </article>
+
+                <article class="project featured" data-category="hardware">
+                    <div class="project-top">
+                        <span class="project-kind">Embedded Systems · 2025</span>
+                        <a class="project-link" href="https://github.com/soruprohan/GeoMapper" target="_blank"
+                            rel="noopener" aria-label="GeoMapper on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17L17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+                    </div>
+                    <h3>GeoMapper</h3>
+                    <p class="project-sub">An ESP32 car that maps its surroundings</p>
+                    <p>Drives by Bluetooth, avoids obstacles on its own, and streams a 360° sonar map to a live web radar.</p>
+                    <ul class="tags">
+                        <li>ESP32</li>
+                        <li>C++</li>
+                        <li>IoT</li>
+                        <li>Ultrasonic sensors</li>
+                    </ul>
+                </article>
+
+                <article class="project featured" data-category="web ai">
+                    <div class="project-top">
+                        <span class="project-kind">Team project · 2025</span>
+                        <a class="project-link" href="https://github.com/polymathicX/HireLink" target="_blank"
+                            rel="noopener" aria-label="HireLink on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17L17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+                    </div>
+                    <h3>HireLink</h3>
+                    <p class="project-sub">AI-assisted job platform for the Bangladeshi market</p>
+                    <p>Resume management, interview scheduling, and AI tools that write job descriptions and analyse skill gaps.</p>
+                    <ul class="tags">
+                        <li>React</li>
+                        <li>Node.js</li>
+                        <li>Express</li>
+                        <li>MongoDB</li>
+                        <li>Tailwind</li>
+                    </ul>
+                </article>
+
+                <article class="project featured" data-category="ai">
+                    <div class="project-top">
+                        <span class="project-kind">Team project · NLP · 2026</span>
+                        <a class="project-link" href="https://github.com/polymathicX/Dhara" target="_blank"
+                            rel="noopener" aria-label="Dhara on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17L17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+                    </div>
+                    <h3>Dhara</h3>
+                    <p class="project-sub">Bangla legal retrieval for citizens</p>
+                    <p>Matches everyday Bangla questions to the right section of law, comparing keyword search with fine-tuned encoders.</p>
+                    <ul class="tags">
+                        <li>Python</li>
+                        <li>Information retrieval</li>
+                        <li>Bangla NLP</li>
+                        <li>Fine-tuning</li>
+                    </ul>
+                </article>
+
+                <article class="project featured" data-category="mobile">
+                    <div class="project-top">
+                        <span class="project-kind">Android · 2026</span>
+                        <a class="project-link" href="https://github.com/soruprohan/SmartGarbage" target="_blank"
+                            rel="noopener" aria-label="Smart Garbage on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17L17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+                    </div>
+                    <h3>Smart Garbage</h3>
+                    <p class="project-sub">Collection app for waste-management drivers</p>
+                    <p>Drivers see their assigned bins, follow map routes, mark collections and message admins in real time.</p>
+                    <ul class="tags">
+                        <li>Java</li>
+                        <li>Android</li>
+                        <li>MVVM</li>
+                        <li>Retrofit</li>
+                        <li>Google Maps</li>
+                    </ul>
+                </article>
+
+                <article class="project featured" data-category="systems">
+                    <div class="project-top">
+                        <span class="project-kind">Compiler Design · 2026</span>
+                        <a class="project-link" href="https://github.com/soruprohan/MedLang" target="_blank"
+                            rel="noopener" aria-label="MedLang on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17L17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+                    </div>
+                    <h3>MedLang</h3>
+                    <p class="project-sub">A medical-themed programming language, built from scratch</p>
+                    <p>Lexer, parser, semantic checks and interpreter for a language with keywords like <code>Diagnose</code> and <code>Discharge</code>.</p>
+                    <ul class="tags">
+                        <li>C</li>
+                        <li>Flex</li>
+                        <li>Bison</li>
+                        <li>AST</li>
+                        <li>Interpreter</li>
+                    </ul>
+                </article>
+
+                <article class="project featured" data-category="systems">
+                    <div class="project-top">
+                        <span class="project-kind">Computer Graphics · 2026</span>
+                        <a class="project-link" href="https://github.com/soruprohan/WindMill" target="_blank"
+                            rel="noopener" aria-label="Windmill Farm on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17L17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+                    </div>
+                    <h3>Windmill Farm</h3>
+                    <p class="project-sub">An interactive 3D countryside in raw OpenGL</p>
+                    <p>Animated windmills, a water wheel and two camera modes, built on my own mesh, texture and shader code.</p>
+                    <ul class="tags">
+                        <li>C++</li>
+                        <li>OpenGL</li>
+                        <li>GLSL</li>
+                        <li>3D Graphics</li>
+                    </ul>
+                </article>
+
+                <article class="project" data-category="web">
+                    <div class="project-top">
+                        <span class="project-kind">Software Engineering · 2026</span>
+                        <a class="project-link" href="https://github.com/soruprohan/mini-marketplace" target="_blank"
+                            rel="noopener" aria-label="Mini Marketplace on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17L17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+                    </div>
+                    <h3>Mini Marketplace</h3>
+                    <p class="project-sub">A production-style Spring Boot application</p>
+                    <p>Admin, seller and buyer roles, with automated tests, Docker and CI/CD deployment to Render.</p>
+                    <ul class="tags">
+                        <li>Java</li>
+                        <li>Spring Boot</li>
+                        <li>PostgreSQL</li>
+                        <li>Docker</li>
+                        <li>CI/CD</li>
+                    </ul>
+                </article>
+
+                <article class="project" data-category="mobile">
+                    <div class="project-top">
+                        <span class="project-kind">iOS · 2026</span>
+                        <a class="project-link" href="https://github.com/soruprohan/Airbnb" target="_blank"
+                            rel="noopener" aria-label="Stays app on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17L17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+                    </div>
+                    <h3>Stays: a SwiftUI booking app</h3>
+                    <p class="project-sub">Airbnb-style travel app, built as a team</p>
+                    <p>Explore listings on a list or map, save wishlists, book stays and manage trips, with prices in BDT.</p>
+                    <ul class="tags">
+                        <li>Swift</li>
+                        <li>SwiftUI</li>
+                        <li>MapKit</li>
+                        <li>MVVM</li>
+                    </ul>
+                </article>
+
+                <article class="project" data-category="web">
+                    <div class="project-top">
+                        <span class="project-kind">Databases · 2025</span>
+                        <a class="project-link" href="https://github.com/soruprohan/InventorySQLFlow" target="_blank"
+                            rel="noopener" aria-label="InventorySQLFlow on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17L17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+                    </div>
+                    <h3>InventorySQLFlow</h3>
+                    <p class="project-sub">An inventory system that shows you its SQL</p>
+                    <p>Displays each SQL query live as you work, with a built-in SQL executor and 50+ annotated examples.</p>
+                    <ul class="tags">
+                        <li>PHP</li>
+                        <li>MySQL</li>
+                        <li>JavaScript</li>
+                        <li>SQL</li>
+                    </ul>
+                </article>
+
+                <article class="project" data-category="web">
+                    <div class="project-top">
+                        <span class="project-kind">Web · 2025</span>
+                        <a class="project-link" href="https://github.com/soruprohan/Inventryx" target="_blank"
+                            rel="noopener" aria-label="Inventryx on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17L17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+                    </div>
+                    <h3>Inventryx</h3>
+                    <p class="project-sub">Multi-warehouse inventory management</p>
+                    <p>Tracks products, warehouses, transfers, purchases and sales, with role-based permissions and dashboards.</p>
+                    <ul class="tags">
+                        <li>Laravel</li>
+                        <li>PHP</li>
+                        <li>MySQL</li>
+                        <li>Bootstrap</li>
+                    </ul>
+                </article>
+
+                <article class="project" data-category="ai">
+                    <div class="project-top">
+                        <span class="project-kind">Machine Learning · 2025</span>
+                        <a class="project-link" href="https://github.com/soruprohan/Machine-Learning-Models"
+                            target="_blank" rel="noopener" aria-label="Machine Learning Models on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17L17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+                    </div>
+                    <h3>Machine Learning Models</h3>
+                    <p class="project-sub">Regression, classification, clustering and more</p>
+                    <p>Course notebooks on the main model families, from SVM and XGBoost to clustering and model selection.</p>
+                    <ul class="tags">
+                        <li>Python</li>
+                        <li>scikit-learn</li>
+                        <li>Jupyter</li>
+                    </ul>
+                </article>
+
+                <article class="project" data-category="mobile">
+                    <div class="project-top">
+                        <span class="project-kind">Android · 2024</span>
+                        <a class="project-link" href="https://github.com/soruprohan/Money-Map-App" target="_blank"
+                            rel="noopener" aria-label="Money Map on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17L17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+                    </div>
+                    <h3>Money Map</h3>
+                    <p class="project-sub">Budget tracker with a finance news feed</p>
+                    <p>Tracks expenses and budgets, backed by Firebase, alongside current finance news.</p>
+                    <ul class="tags">
+                        <li>Java</li>
+                        <li>Android</li>
+                        <li>Firebase</li>
+                    </ul>
+                </article>
+
+                <article class="project" data-category="mobile">
+                    <div class="project-top">
+                        <span class="project-kind">iOS · 2026</span>
+                        <a class="project-link" href="https://github.com/soruprohan/SwiftUI-Notes-App" target="_blank"
+                            rel="noopener" aria-label="SwiftUI Notes on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17L17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+                    </div>
+                    <h3>SwiftUI Notes</h3>
+                    <p class="project-sub">Per-user cloud notes on iOS</p>
+                    <p>Email sign-in and real-time sync through Firebase, with each user's notes kept separate.</p>
+                    <ul class="tags">
+                        <li>Swift</li>
+                        <li>SwiftUI</li>
+                        <li>Firebase</li>
+                    </ul>
+                </article>
+
+                <article class="project" data-category="hardware">
+                    <div class="project-top">
+                        <span class="project-kind">Computer Architecture · 2025</span>
+                        <a class="project-link" href="https://github.com/soruprohan/A-Tiny-18-bit-CPU-Design"
+                            target="_blank" rel="noopener" aria-label="18-bit CPU on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17L17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+                    </div>
+                    <h3>A Tiny 18-bit CPU</h3>
+                    <p class="project-sub">A minimal computer, gate by gate</p>
+                    <p>Simulated in Logisim to show how a processor fetches, decodes and executes instructions.</p>
+                    <ul class="tags">
+                        <li>Logisim</li>
+                        <li>Digital Logic</li>
+                        <li>ISA Design</li>
+                    </ul>
+                </article>
+
+                <article class="project" data-category="hardware">
+                    <div class="project-top">
+                        <span class="project-kind">Digital Logic · 2025</span>
+                        <a class="project-link" href="https://github.com/soruprohan/A-Digital-Clock-Logic-Design"
+                            target="_blank" rel="noopener" aria-label="Digital Clock on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17L17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+                    </div>
+                    <h3>Digital Clock Logic Design</h3>
+                    <p class="project-sub">A clock from flip-flops up</p>
+                    <p>Built at circuit level from clock pulses, flip-flops and displays, with an extra special-function mode.</p>
+                    <ul class="tags">
+                        <li>Flip-flops</li>
+                        <li>Sequential Logic</li>
+                    </ul>
+                </article>
+
+                <article class="project" data-category="systems">
+                    <div class="project-top">
+                        <span class="project-kind">Algorithms · 2025</span>
+                        <a class="project-link"
+                            href="https://github.com/soruprohan/Strassen-s-Matrix-Multiplication-and-Closest-Pair-of--Points-Algorithm-Analysis"
+                            target="_blank" rel="noopener" aria-label="Algorithm analysis on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 17L17 7M8 7h9v9" />
+                            </svg>
+                        </a>
+                    </div>
+                    <h3>Divide &amp; Conquer Analysis</h3>
+                    <p class="project-sub">Strassen's multiplication and closest pair of points</p>
+                    <p>Benchmarks both algorithms against the naive approaches to compare theory with measured runtime.</p>
+                    <ul class="tags">
+                        <li>C++</li>
+                        <li>Algorithms</li>
+                        <li>Benchmarking</li>
+                    </ul>
+                </article>
+
+            </div>
+
+            <div class="projects-more reveal">
+                <button class="btn btn-ghost" id="show-more" type="button" aria-expanded="false">
+                    Show all projects
+                </button>
+                <a class="text-link" href="https://github.com/soruprohan?tab=repositories" target="_blank"
+                    rel="noopener">Browse everything on GitHub &rarr;</a>
+            </div>
+        </section>
+
+        <!-- ============ Skills ============ -->
+        <section class="section container" id="skills">
+            <header class="section-head reveal">
+                <span class="section-num">05</span>
+                <h2>Skills &amp; tools</h2>
+            </header>
+
+            <div class="skills-grid">
+                <div class="skill-group reveal">
+                    <h3>Languages</h3>
+                    <ul class="chips">
+                        <li>Python</li>
+                        <li>C</li>
+                        <li>C++</li>
+                        <li>Java</li>
+                        <li>JavaScript</li>
+                        <li>TypeScript</li>
+                        <li>PHP</li>
+                        <li>Swift</li>
+                        <li>C#</li>
+                        <li>SQL</li>
+                        <li>Assembly</li>
+                    </ul>
+                </div>
+                <div class="skill-group reveal">
+                    <h3>AI &amp; Data</h3>
+                    <ul class="chips">
+                        <li>scikit-learn</li>
+                        <li>TensorFlow</li>
+                        <li>Keras</li>
+                        <li>PyTorch</li>
+                        <li>Pandas</li>
+                        <li>NumPy</li>
+                        <li>Matplotlib</li>
+                        <li>NLP</li>
+                        <li>LLM APIs</li>
+                    </ul>
+                </div>
+                <div class="skill-group reveal">
+                    <h3>Web &amp; Backend</h3>
+                    <ul class="chips">
+                        <li>React</li>
+                        <li>Next.js</li>
+                        <li>Node.js</li>
+                        <li>Express</li>
+                        <li>FastAPI</li>
+                        <li>Spring Boot</li>
+                        <li>Laravel</li>
+                        <li>HTML &amp; CSS</li>
+                        <li>Tailwind</li>
+                        <li>Bootstrap</li>
+                    </ul>
+                </div>
+                <div class="skill-group reveal">
+                    <h3>Mobile</h3>
+                    <ul class="chips">
+                        <li>Android (Java)</li>
+                        <li>SwiftUI</li>
+                        <li>Firebase</li>
+                        <li>Retrofit</li>
+                    </ul>
+                </div>
+                <div class="skill-group reveal">
+                    <h3>Databases</h3>
+                    <ul class="chips">
+                        <li>PostgreSQL</li>
+                        <li>MySQL</li>
+                        <li>MongoDB</li>
+                        <li>Oracle</li>
+                        <li>Firestore</li>
+                    </ul>
+                </div>
+                <div class="skill-group reveal">
+                    <h3>Systems &amp; Tools</h3>
+                    <ul class="chips">
+                        <li>Git</li>
+                        <li>Docker</li>
+                        <li>GitHub Actions</li>
+                        <li>Linux</li>
+                        <li>OpenGL</li>
+                        <li>Flex &amp; Bison</li>
+                        <li>ESP32 / Arduino</li>
+                        <li>Logisim</li>
+                        <li>Figma</li>
+                        <li>LaTeX</li>
+                    </ul>
+                </div>
+            </div>
+
+            <p class="spoken reveal"><span class="mono">Spoken:</span> Bengali (native) · English (fluent)</p>
+        </section>
+
+        <!-- ============ Achievements ============ -->
+        <section class="section container" id="achievements">
+            <header class="section-head reveal">
+                <span class="section-num">06</span>
+                <h2>Achievements</h2>
+            </header>
+
+            <div class="achievements">
+                <article class="achievement reveal">
+                    <span class="ach-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M13 2L3 14h8l-1 8 10-12h-8l1-8z" />
+                        </svg>
+                    </span>
+                    <div>
+                        <h3>Winner, Online Track, Build With Gemma @ Bangladesh 2026</h3>
+                        <p>A <a href="https://www.kaggle.com/competitions/build-with-gemma-bangladesh" target="_blank"
+                                rel="noopener">national AI hackathon</a> powered by Google DeepMind's Gemma models. Our
+                            team won with <a href="https://github.com/soruprohan/UIU_Hacathon" target="_blank"
+                                rel="noopener">Disha</a>, a disaster-response app that runs Gemma 4 offline on a
+                            phone.</p>
+                    </div>
+                </article>
+                <article class="achievement reveal">
+                    <span class="ach-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H3.5a3.5 3.5 0 0 0 3.7 4M17 6h3.5a3.5 3.5 0 0 1-3.7 4M12 14v4M8 21h8M9.5 21c0-1.7 1-3 2.5-3s2.5 1.3 2.5 3" />
+                        </svg>
+                    </span>
+                    <div>
+                        <h3>1st Place, IEOM Global Heritage Symposium 2026</h3>
+                        <p>Our team won this symposium on industrial engineering and operations management in Khulna with
+                            the research project <em>A Closed-Loop Simulator for Testing Railway Interlocking
+                                Firmware</em>.</p>
+                    </div>
+                </article>
+                <article class="achievement reveal">
+                    <span class="ach-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <circle cx="12" cy="9" r="6" />
+                            <path d="M8.5 14L7 22l5-3 5 3-1.5-8" />
+                        </svg>
+                    </span>
+                    <div>
+                        <h3>Dean's Award</h3>
+                        <p>Awarded for First Class Honours results at KUET.</p>
+                    </div>
+                </article>
+                <article class="achievement reveal">
+                    <span class="ach-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M22 10L12 5 2 10l10 5 10-5z" />
+                            <path d="M6 12v5c3 2 9 2 12 0v-5" />
+                        </svg>
+                    </span>
+                    <div>
+                        <h3>University Merit Scholarship</h3>
+                        <p>Awarded for placing among the top 10% of students at KUET.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============ Contact ============ -->
+        <section class="section container" id="contact">
+            <header class="section-head reveal">
+                <span class="section-num">07</span>
+                <h2>Get in touch</h2>
+            </header>
+
+            <div class="contact-grid">
+                <div class="contact-intro reveal">
+                    <p class="contact-lead">I would be glad to hear about research collaborations, graduate study
+                        opportunities, or questions about my work.</p>
+
+                    <a class="contact-email" href="mailto:sorupr5@gmail.com">sorupr5@gmail.com</a>
+
+                    <ul class="contact-list">
+                        <li><span class="mono">Based in</span> Khulna, Bangladesh</li>
+                        <li><span class="mono">GitHub</span> <a href="https://github.com/soruprohan" target="_blank"
+                                rel="noopener">github.com/soruprohan</a></li>
+                        <li><span class="mono">LinkedIn</span> <a href="https://www.linkedin.com/in/soruprohan"
+                                target="_blank" rel="noopener">linkedin.com/in/soruprohan</a></li>
+                    </ul>
+                </div>
+
+                <!-- No backend needed: the form opens the visitor's mail app with the message pre-filled -->
+                <form class="contact-form reveal" id="contact-form" novalidate>
+                    <div class="field-row">
+                        <label class="field">
+                            <span>Your name</span>
+                            <input type="text" name="name" autocomplete="name" required>
+                        </label>
+                        <label class="field">
+                            <span>Subject</span>
+                            <input type="text" name="subject" placeholder="Optional">
+                        </label>
+                    </div>
+                    <label class="field">
+                        <span>Message</span>
+                        <textarea name="message" rows="6" required></textarea>
+                    </label>
+                    <button type="submit" class="btn btn-primary">
+                        Send message
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M5 12h14M13 6l6 6-6 6" />
+                        </svg>
+                    </button>
+                    <p class="form-note" id="form-note" role="status">This opens your email app with the message ready
+                        to send.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ Footer ============ -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year">2026</span> Md. Sorup Rohan</p>
+            <a href="#home" class="text-link">Back to top &uarr;</a>
+        </div>
+    </footer>
+
+    <button class="to-top" id="to-top" type="button" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7" />
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

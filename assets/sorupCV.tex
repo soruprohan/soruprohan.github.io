@@ -1,0 +1,173 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[left=1.5cm, right=1.5cm, top=1.3cm, bottom=1.3cm]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage[hidelinks]{hyperref}
+
+% ---------- Colours ----------
+\definecolor{accent}{RGB}{0, 51, 102}
+\definecolor{linkcolor}{RGB}{0, 102, 204}
+\hypersetup{colorlinks=true, urlcolor=linkcolor, linkcolor=linkcolor}
+
+% ---------- Section style ----------
+\titleformat{\section}{\large\bfseries\scshape\color{accent}}{}{0em}{}[\vspace{-6pt}\rule{\textwidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{10pt}{6pt}
+
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.1em, itemsep=1pt, parsep=1pt, topsep=2pt}
+\pagestyle{empty}
+\interlinepenalty=10000 % keep each entry on one page
+
+% \project{Title}{URL}{Context}{Tech stack}{Description}
+\newcommand{\project}[5]{%
+  \item \href{#2}{\textbf{#1}} \hfill \textit{#3}\\*
+  \textit{\small #4}\\*
+  #5
+}
+
+% \defproject{name}{Title}{URL}{Context}{Tech stack}{Description}
+\makeatletter
+\newcommand{\defproject}[6]{\expandafter\gdef\csname cvproj@#1\endcsname{\project{#2}{#3}{#4}{#5}{#6}}}
+% \cvprojects{name,name,...} prints the named projects in that order
+\newcommand{\cvprojects}[1]{%
+  \edef\cv@list{\zap@space#1 \@empty}% spaces after commas are fine
+  \begin{itemize}
+    \@for\cv@name:=\cv@list\do{%
+      \ifcsname cvproj@\cv@name\endcsname
+        \csname cvproj@\cv@name\endcsname
+      \else
+        \PackageError{sorupCV}{Unknown project name "\cv@name"}{Check the names in \string\cvprojects.}%
+      \fi}%
+  \end{itemize}}
+\makeatother
+
+\begin{document}
+
+% ---------- Header ----------
+\begin{center}
+    {\huge\bfseries Md. Sorup Rohan}\\[3pt]
+    Undergraduate Student, Computer Science \& Engineering, KUET\\[3pt]
+    \faEnvelope\ \href{mailto:sorupr5@gmail.com}{sorupr5@gmail.com} \quad
+    \faGithub\ \href{https://github.com/soruprohan}{github.com/soruprohan} \quad
+    \faLinkedin\ \href{https://linkedin.com/in/soruprohan}{linkedin.com/in/soruprohan} \quad
+    \faGlobe\ \href{https://soruprohan.github.io}{soruprohan.github.io}
+\end{center}
+
+% ---------- Research interests ----------
+\section*{Research Interests}
+Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, Data Science.
+
+% ---------- Education ----------
+\section*{Education}
+\textbf{Khulna University of Engineering \& Technology (KUET)} \hfill \textit{Khulna, Bangladesh}\\
+\textit{Bachelor of Science in Computer Science and Engineering} \hfill \textit{2023 -- present}\\
+\textbf{CGPA: 3.92} / 4.00 (as of 7th semester) \quad $\cdot$ \quad Class rank: \textbf{4\textsuperscript{th} of 121}
+
+\vspace{4pt}
+\textbf{Cantonment Public School \& College} \hfill \textit{Rangpur, Bangladesh}\\
+\textit{Higher Secondary Certificate (HSC)} \hfill \textit{2019 -- 2021}\\
+\textbf{GPA: 5.00} / 5.00
+
+\vspace{4pt}
+\textbf{Rangpur Zilla School} \hfill \textit{Rangpur, Bangladesh}\\
+\textit{Secondary School Certificate (SSC)} \hfill \textit{2011 -- 2019}\\
+\textbf{GPA: 5.00} / 5.00
+
+% ---------- Research ----------
+\section*{Research}
+\begin{itemize}
+    \item \textbf{Open-vocabulary detection for South Asian road scenes} \hfill \textit{Manuscript in preparation}\\
+    Zero- and few-shot evaluation of open-vocabulary object detectors on vehicles that common benchmarks do not cover, including the effect of local vehicle names and transfer between datasets.
+
+    \item \textbf{Forecasting electricity demand under load shedding} \hfill \textit{Manuscript in preparation, joint work}\\
+    Compares pretrained time-series foundation models with tuned baselines on Bangladesh's hourly national load, and studies how to recover demand hidden by load shedding.
+
+    \item \textbf{Bangla text in generated images} \hfill \textit{Ongoing}\\
+    A benchmark with an OCR-based scorer for how accurately text-to-image models write Bangla, and a synthetic-data method for training open models to write it.
+\end{itemize}
+
+% ---------- Projects ----------
+% Each project has a short name. The \cvprojects line below decides which ones
+% appear and in what order: rearrange, add or remove names there.
+\defproject{disha}{Disha: Offline AI Disaster-Response Companion}{https://github.com/soruprohan/UIU_Hacathon}{Build With Gemma @ Bangladesh, 2026}
+        {Gemma 4 E2B (on-device), LiteRT-LM, RAG, Kotlin, Jetpack Compose, Python}
+        {Team-built Android app that runs Gemma 4 entirely on the phone for use when floods and cyclones take networks down. It triages rescue messages from text and photos, gives cited first-aid answers in Bangla and English, locates the nearest of 9,525 shelters, and relays signed SOS messages between phones.}
+
+\defproject{stress}{Student Stress Profiles}{https://github.com/soruprohan/ml-project}{Machine Learning, 2026}
+        {Python, scikit-learn, WEKA}
+        {Clustering of 987 survey responses from Bangladeshi engineering students into three stress profiles. In a team of five, responsible for principal component analysis, factor analysis and feature construction.}
+
+\defproject{dhara}{Dhara: Bangla Legal Retrieval}{https://github.com/polymathicX/Dhara}{Team project, 2026}
+        {Python, information retrieval, multilingual sentence encoders}
+        {Matches questions in everyday Bangla to the relevant section of law with its citation, comparing keyword search with word embeddings and fine-tuned encoders.}
+
+\defproject{ade}{ADE-Sentinel: Adverse Drug Event Extraction}{https://github.com/sifatul-islam-onik/ADE-Sentinel}{Team project, NLP, 2026}
+        {Python, PyTorch, BiLSTM-CRF, BiomedBERT, Streamlit}
+        {Two-stage pipeline that detects sentences reporting adverse drug events and tags the drug and effect, with a comparison of generic and PubMed-trained word embeddings.}
+
+\defproject{hirelink}{HireLink: AI-assisted Job Platform}{https://github.com/polymathicX/HireLink}{Team project, 2025}
+        {React, Node.js, Express, MongoDB, Tailwind CSS, Groq AI}
+        {MERN recruitment platform for the Bangladeshi market with JWT auth and role-based access, resume management, interview scheduling, AI job-description generation and skill-gap analysis.}
+
+\defproject{medlang}{MedLang: A Custom Programming Language}{https://github.com/soruprohan/MedLang}{Compiler Design, 2026}
+        {C, Flex, Bison}
+        {Medical-themed language with lexer, parser, AST, symbol table and semantic analysis (type, scope and return checks), executed by a tree-walking interpreter.}
+
+\defproject{marketplace}{Mini Marketplace}{https://github.com/soruprohan/mini-marketplace}{Software Engineering, 2026}
+        {Java, Spring Boot, Spring Security, PostgreSQL, JUnit, Mockito, Docker, GitHub Actions}
+        {Layered full-stack marketplace with Admin/Seller/Buyer roles, unit and integration tests, containerised setup and CI/CD deployment to Render.}
+
+\defproject{windmill}{Windmill Farm: 3D Scene in OpenGL}{https://github.com/soruprohan/WindMill}{Computer Graphics, 2026}
+        {C++, OpenGL, GLSL}
+        {Interactive 3D countryside with animated windmills and a water wheel, built on hand-written mesh, buffer, texture and shader abstractions, with free-fly and orbit cameras.}
+
+\defproject{geomapper}{GeoMapper: IoT Mapping Car}{https://github.com/soruprohan/GeoMapper}{Embedded Systems, 2025}
+        {ESP32, C++, Ultrasonic sensors, Bluetooth, Wi-Fi}
+        {Interrupt-driven car with remote control, autonomous obstacle avoidance and 360\textdegree{} sonar mapping streamed to a live web radar view.}
+
+\defproject{garbage}{Smart Garbage}{https://github.com/soruprohan/SmartGarbage}{Android, 2026}
+        {Java, Android, MVVM, Retrofit, Google Maps, WebSockets}
+        {Driver app for waste collection with assigned-bin lists, map routing, collection tracking and real-time messaging.}
+
+\defproject{sqlflow}{InventorySQLFlow}{https://github.com/soruprohan/InventorySQLFlow}{Databases, 2025}
+        {PHP, MySQL, JavaScript, SQL}
+        {Inventory system that shows each SQL query as it runs, covering joins, aggregates, subqueries and views, with a built-in SQL executor, full CRUD and more than 50 annotated query examples.}
+
+\defproject{airbnb}{Airbnb-style Booking App}{https://github.com/soruprohan/Airbnb}{Team project, iOS, 2026}
+        {Swift, SwiftUI, MapKit, MVVM}
+        {Travel app where users explore listings on a list or map, save wishlists, book stays and manage trips, with sign-up, login and prices converted from USD to BDT.}
+
+\section*{Selected Projects}
+\cvprojects{disha,stress,ade,geomapper,hirelink,dhara,garbage,medlang,windmill,marketplace,airbnb,sqlflow}
+{\small Further projects (Money Map, Inventryx, SwiftUI Notes, 18-bit CPU design): \href{https://github.com/soruprohan?tab=repositories}{github.com/soruprohan}}
+
+% ---------- Achievements ----------
+\section*{Achievements}
+\begin{itemize}
+    \item \textbf{Winner, Online Track}, \href{https://www.kaggle.com/competitions/build-with-gemma-bangladesh}{\textbf{Build With Gemma @ Bangladesh}}, 2026: national AI hackathon powered by Google DeepMind's Gemma models. Won as a team with \textit{Disha}.
+    \item \textbf{1st Place, IEOM Global Heritage Symposium on Industrial Engineering and Operations Management}, Khulna, 2026, for the team research project \textit{A Closed-Loop Simulator for Testing Railway Interlocking Firmware}.
+    \item \textbf{Dean's Award} for First Class Honours results, KUET
+    \item \textbf{University Merit Scholarship} for placing among the top 10\% of students, KUET, 2022
+\end{itemize}
+
+% ---------- Skills ----------
+\section*{Technical Skills}
+\begin{tabular}{@{}p{3.6cm}p{13.8cm}@{}}
+\textbf{Languages:}        & Python, C, C++, Java, JavaScript, TypeScript, PHP, Swift, C\#, SQL, Assembly \\
+\textbf{AI \& Data:}       & scikit-learn, TensorFlow, Keras, PyTorch, Pandas, NumPy, Matplotlib, LLM APIs \\
+\textbf{Web \& Backend:}   & React, Next.js, Node.js, Express, FastAPI, Spring Boot, Laravel, Tailwind, Bootstrap \\
+\textbf{Mobile:}           & Android (Java), SwiftUI, Firebase \\
+\textbf{Databases:}        & PostgreSQL, MySQL, MongoDB, Oracle, Firestore \\
+\textbf{Tools \& Systems:} & Git, Docker, GitHub Actions, Linux, OpenGL, Flex \& Bison, ESP32/Arduino, Logisim, Figma, \LaTeX \\
+\end{tabular}
+
+% ---------- Languages ----------
+\section*{Languages}
+Bengali (native) \quad $\cdot$ \quad English (fluent)
+
+\end{document}
